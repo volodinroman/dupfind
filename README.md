@@ -38,12 +38,6 @@ The binary will be created at:
 
 `target\release\dupfind.exe`
 
-Optional copy to a local `build` folder:
-
-```powershell
-New-Item -ItemType Directory -Force build | Out-Null
-Copy-Item .\target\release\dupfind.exe .\build\dupfind.exe -Force
-```
 
 ## Usage
 
